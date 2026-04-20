@@ -5,7 +5,7 @@ const RelatedProjects = ({ relatedProjects }) => {
 		/* Re-engagement section to navigate to other case studies. */
 		<div className='mt-14'>
 			<h2 className='text-2xl md:text-3xl font-bold text-primary'>
-				Related Case Studies
+				Related Works
 			</h2>
 			<div className='grid md:grid-cols-3 gap-6 mt-6'>
 				{relatedProjects.map((item) => (

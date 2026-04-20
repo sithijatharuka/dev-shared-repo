@@ -1,7 +1,7 @@
 const OurWorksHero = () => {
 	return (
 		/* Intro banner for the case studies listing page. */
-		<div className='bg-gradient-to-br from-primary to-[#2d2f73] text-white rounded-3xl p-8 md:p-12 shadow-xl'>
+		<div className='mt-6 bg-gradient-to-br from-primary to-[#2d2f73] text-white rounded-3xl p-8 md:p-12 shadow-xl'>
 			<p className='uppercase tracking-[0.22em] text-xs md:text-sm text-orange-200 font-semibold'>
 				Case Studies
 			</p>

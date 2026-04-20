@@ -27,7 +27,7 @@ const OurWorkDetail = () => {
 				<meta name='description' content={project.description} />
 			</Helmet>
 
-			<section className='min-h-screen bg-slate-50 pt-28 pb-20'>
+			<section className='min-h-screen bg-slate-50 pt-0 pb-20'>
 				<div className='max-w-7xl mx-auto px-4 md:px-8'>
 					{/* Hero image + quick metadata summary. */}
 					<ProjectHeaderCard project={project} />

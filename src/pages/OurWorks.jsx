@@ -23,7 +23,7 @@ const OurWorks = () => {
 
 	return (
 		<>
-			<section className='min-h-screen bg-slate-50 pt-28 pb-20 px-4 md:px-8'>
+			<section className='min-h-screen bg-slate-50 pt-0 pb-20 px-4 md:px-8'>
 				<div className='max-w-7xl mx-auto'>
 					{/* Top hero area for page context and value proposition. */}
 					<OurWorksHero />

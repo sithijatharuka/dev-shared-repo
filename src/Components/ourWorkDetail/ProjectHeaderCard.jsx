@@ -6,7 +6,7 @@ const ProjectHeaderCard = ({ project }) => {
 			{/* Quick route back to the case-study listing. */}
 			<Link
 				to='/our-works'
-				className='inline-flex items-center text-sm font-semibold text-primary hover:text-secondary transition-colors'
+				className='inline-flex mt-6 items-center text-sm font-semibold text-primary hover:text-secondary transition-colors'
 			>
 				&lt; Back to portfolio
 			</Link>
